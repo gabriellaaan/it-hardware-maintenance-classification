@@ -50,4 +50,4 @@ Dependensi lokal: `pip install -r requirements.txt`.
 
 ## Lisensi
 
-Belum ditentukan — tambahkan file `LICENSE` sebelum repo dibuat publik.
+MIT License. Lihat file [LICENSE](LICENSE).
